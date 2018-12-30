@@ -8,6 +8,7 @@ remember to run `pod install` or `pod update` before running demo app
 ```pod 'JCUtils/JCFloatingView', :podspec => 'https://raw.githubusercontent.com/EzlyJohnnie/JCUtilsDemo/master/JCUtils.podspec'```
 
 - JCAuthentication: utils for biometeic and passcode (app level, not using system passcode) authentication.<br>
+JCAuthentication uses a customised version of [PAPasscode](https://github.com/dhennessy/PAPasscode) for passcode authentication<br>
 ```pod 'JCUtils/JCAuthentication', :podspec => 'https://raw.githubusercontent.com/EzlyJohnnie/JCUtilsDemo/feature/restructure/JCUtils.podspec'```
 
 - JCDesign: UI components and base UI classes<br>
